@@ -1,0 +1,4 @@
+interface:
+  display_name: Bead Pattern Web Builder
+  short_description: Build an editable MARD 221 bead-pattern web app from images
+  default_prompt: Create a browser-local bead-pattern web app with MARD 221 colors, dominant-color flat sampling, board layouts, labels, mirror controls, texture preview, and 4K export.
